@@ -1,0 +1,18 @@
+{
+  "name": "mcp-authenticated-browser",
+  "version": "1.0.0",
+  "description": "MCP server for accessing VPN-protected and authenticated documentation",
+  "type": "module",
+  "bin": {
+    "mcp-authenticated-browser": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "puppeteer": "^24.15.0",
+    "cheerio": "^1.0.0-rc.12",
+    "turndown": "^7.1.2"
+  }
+}
